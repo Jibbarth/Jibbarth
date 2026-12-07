@@ -1,4 +1,4 @@
-![banner image](https://images.unsplash.com/photo-1630332458839-5ece43363621?crop=entropy&amp;cs=srgb&amp;fm=jpg&amp;ixid=M3w2MzI5ODF8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY0MTYzNzl8&amp;ixlib=rb-4.1.0&amp;q=85&amp;auto=format&amp;w=854&amp;h=300&amp;fit=crop&amp;crop=edges,entropy)
+![banner image](https://images.unsplash.com/photo-1692106979244-a2ac98253f6b?crop=entropy&amp;cs=srgb&amp;fm=jpg&amp;ixid=M3w2MzI5ODF8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY2Mjc2Nzd8&amp;ixlib=rb-4.1.0&amp;q=85&amp;auto=format&amp;w=854&amp;h=300&amp;fit=crop&amp;crop=edges,entropy)
 
 <h2 align="center">Hi, I'm Jibé 👋</h2>
 
@@ -19,7 +19,7 @@ I'm **Lead developer** at **Synolia** based in **Bordeaux**.
       <td width="33.333333333333%" align="center">
           <a href="https://github.com/Jibbarth/slacknewsletter">
             <p>Slack Newsletter</p>
-            <img src="https://images.unsplash.com/photo-1660137340590-d48549625980?crop=entropy&amp;cs=srgb&amp;fm=jpg&amp;ixid=M3w2MzI5ODF8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY0MTYzODN8&amp;ixlib=rb-4.1.0&amp;q=85&amp;auto=format&amp;w=200&amp;h=150&amp;fit=crop&amp;crop=edges,entropy" />
+            <img src="https://images.unsplash.com/photo-1644574141709-c739285ae771?crop=entropy&amp;cs=srgb&amp;fm=jpg&amp;ixid=M3w2MzI5ODF8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY2Mjc2ODF8&amp;ixlib=rb-4.1.0&amp;q=85&amp;auto=format&amp;w=200&amp;h=150&amp;fit=crop&amp;crop=edges,entropy" />
           </a>
       </td>
       <td width="33.333333333333%" align="center">
@@ -55,11 +55,11 @@ I'm **Lead developer** at **Synolia** based in **Bordeaux**.
 
 **🌟 Latest Stars**:
 
+* [RunIO-dev/workflow-gate](https://github.com/RunIO-dev/workflow-gate)  - _The Symfony Workflow decides which tools an AI agent has._
 * [gulivan/worker755](https://github.com/gulivan/worker755)  - _A browser game where an AI manager thinks you are its subagent. Play at worker755.com_
 * [google-gemini/demolab](https://github.com/google-gemini/demolab)  - _Skills, prompts, and scripts used to build and reproduce Gemini model demos_
 * [SymfonyCon/2026-talks](https://github.com/SymfonyCon/2026-talks) 
 * [mjmirza/app-store-compliance](https://github.com/mjmirza/app-store-compliance)  - _Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents._
-* [PHPantom-dev/phpantom_lsp](https://github.com/PHPantom-dev/phpantom_lsp)  - _Fast PHP language server with deep type intelligence. Generics, frameworks, PHPStan annotations. Ready in an instant._
 
 <details>
 <summary> Want to see my github stats ? </summary>
