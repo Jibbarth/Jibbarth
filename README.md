@@ -1,4 +1,4 @@
-![banner image](https://images.unsplash.com/photo-1611924707078-da8777fc99cb?crop=entropy&amp;cs=srgb&amp;fm=jpg&amp;ixid=M3w2MzI5ODF8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTcwNTM1NjN8&amp;ixlib=rb-4.1.0&amp;q=85&amp;auto=format&amp;w=854&amp;h=300&amp;fit=crop&amp;crop=edges,entropy)
+![banner image](https://images.unsplash.com/photo-1552308995-2baac1ad5490?crop=entropy&amp;cs=srgb&amp;fm=jpg&amp;ixid=M3w2MzI5ODF8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTcxMDQ5NzJ8&amp;ixlib=rb-4.1.0&amp;q=85&amp;auto=format&amp;w=854&amp;h=300&amp;fit=crop&amp;crop=edges,entropy)
 
 <h2 align="center">Hi, I'm Jibé 👋</h2>
 
@@ -19,7 +19,7 @@ I'm **Lead developer** at **Synolia** based in **Bordeaux**.
       <td width="33.333333333333%" align="center">
           <a href="https://github.com/Jibbarth/slacknewsletter">
             <p>Slack Newsletter</p>
-            <img src="https://images.unsplash.com/photo-1602265568624-29e8dc535bd6?crop=entropy&amp;cs=srgb&amp;fm=jpg&amp;ixid=M3w2MzI5ODF8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTcwNTM1Njl8&amp;ixlib=rb-4.1.0&amp;q=85&amp;auto=format&amp;w=200&amp;h=150&amp;fit=crop&amp;crop=edges,entropy" />
+            <img src="https://images.unsplash.com/photo-1660137340590-d48549625980?crop=entropy&amp;cs=srgb&amp;fm=jpg&amp;ixid=M3w2MzI5ODF8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTcxMDQ5NzZ8&amp;ixlib=rb-4.1.0&amp;q=85&amp;auto=format&amp;w=200&amp;h=150&amp;fit=crop&amp;crop=edges,entropy" />
           </a>
       </td>
       <td width="33.333333333333%" align="center">
@@ -55,11 +55,11 @@ I'm **Lead developer** at **Synolia** based in **Bordeaux**.
 
 **🌟 Latest Stars**:
 
+* [shaharia-lab/slackcli](https://github.com/shaharia-lab/slackcli)  - _Slack CLI for humans and AI agents. Read, send, search and reply across one or many Slack workspaces from the terminal. No Slack app needed._
 * [googleworkspace/cli](https://github.com/googleworkspace/cli)  - _Community CLI for Google Workspace APIs._
 * [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)  - _The agent that grows with you_
 * [RitOnchain/awesome-free-ai-apis](https://github.com/RitOnchain/awesome-free-ai-apis)  - _Curated factory of every free AI API : 89 verified providers, 458 free models &amp; upto 200,000 free requests a month._
 * [RunIO-dev/workflow-gate](https://github.com/RunIO-dev/workflow-gate)  - _The Symfony Workflow decides which tools an AI agent has._
-* [gulivan/worker755](https://github.com/gulivan/worker755)  - _A browser game where an AI manager thinks you are its subagent. Play at worker755.com_
 
 <details>
 <summary> Want to see my github stats ? </summary>
