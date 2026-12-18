@@ -1,4 +1,4 @@
-![banner image](https://images.unsplash.com/photo-1632910121591-29e2484c0259?crop=entropy&amp;cs=srgb&amp;fm=jpg&amp;ixid=M3w2MzI5ODF8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc1OTYyNzZ8&amp;ixlib=rb-4.1.0&amp;q=85&amp;auto=format&amp;w=854&amp;h=300&amp;fit=crop&amp;crop=edges,entropy)
+![banner image](https://images.unsplash.com/photo-1669023414162-8b0573b9c6b2?crop=entropy&amp;cs=srgb&amp;fm=jpg&amp;ixid=M3w2MzI5ODF8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc2MzAyNzF8&amp;ixlib=rb-4.1.0&amp;q=85&amp;auto=format&amp;w=854&amp;h=300&amp;fit=crop&amp;crop=edges,entropy)
 
 <h2 align="center">Hi, I'm Jibé 👋</h2>
 
@@ -19,7 +19,7 @@ I'm **Lead developer** at **Synolia** based in **Bordeaux**.
       <td width="33.333333333333%" align="center">
           <a href="https://github.com/Jibbarth/slacknewsletter">
             <p>Slack Newsletter</p>
-            <img src="https://images.unsplash.com/photo-1705988142466-e468bc654eeb?crop=entropy&amp;cs=srgb&amp;fm=jpg&amp;ixid=M3w2MzI5ODF8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc1OTYyODB8&amp;ixlib=rb-4.1.0&amp;q=85&amp;auto=format&amp;w=200&amp;h=150&amp;fit=crop&amp;crop=edges,entropy" />
+            <img src="https://images.unsplash.com/photo-1660137340590-d48549625980?crop=entropy&amp;cs=srgb&amp;fm=jpg&amp;ixid=M3w2MzI5ODF8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc2MzAyNzV8&amp;ixlib=rb-4.1.0&amp;q=85&amp;auto=format&amp;w=200&amp;h=150&amp;fit=crop&amp;crop=edges,entropy" />
           </a>
       </td>
       <td width="33.333333333333%" align="center">
@@ -55,11 +55,11 @@ I'm **Lead developer** at **Synolia** based in **Bordeaux**.
 
 **🌟 Latest Stars**:
 
+* [YoanWai/stremio-mcp](https://github.com/YoanWai/stremio-mcp)  - _MCP server for Stremio. Search and browse titles, manage the library, install and order addons across every signed-in device, and control playback on desktop, Chromecast or Android TV._
 * [cortexkit/magic-context](https://github.com/cortexkit/magic-context)  - _Unbounded context. Memory that manages itself. One session, for life. The hippocampus for coding agents, part of CortexKit._
 * [erkamyaman/unslop-anything](https://github.com/erkamyaman/unslop-anything)  - _Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes AI-looking UI and UX in mobile apps, web apps, and websites._
 * [shaharia-lab/slackcli](https://github.com/shaharia-lab/slackcli)  - _Slack CLI for humans and AI agents. Read, send, search and reply across one or many Slack workspaces from the terminal. No Slack app needed._
 * [googleworkspace/cli](https://github.com/googleworkspace/cli)  - _Community CLI for Google Workspace APIs._
-* [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)  - _The agent that grows with you_
 
 <details>
 <summary> Want to see my github stats ? </summary>
