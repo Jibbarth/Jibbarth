@@ -1,4 +1,4 @@
-![banner image](https://images.unsplash.com/photo-1763568258143-497992aa73da?crop=entropy&amp;cs=srgb&amp;fm=jpg&amp;ixid=M3w2MzI5ODF8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc4Mjg2MTh8&amp;ixlib=rb-4.1.0&amp;q=85&amp;auto=format&amp;w=854&amp;h=300&amp;fit=crop&amp;crop=edges,entropy)
+![banner image](https://images.unsplash.com/photo-1611924707078-da8777fc99cb?crop=entropy&amp;cs=srgb&amp;fm=jpg&amp;ixid=M3w2MzI5ODF8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc4NjQwODl8&amp;ixlib=rb-4.1.0&amp;q=85&amp;auto=format&amp;w=854&amp;h=300&amp;fit=crop&amp;crop=edges,entropy)
 
 <h2 align="center">Hi, I'm Jibé 👋</h2>
 
@@ -19,7 +19,7 @@ I'm **Lead developer** at **Synolia** based in **Bordeaux**.
       <td width="33.333333333333%" align="center">
           <a href="https://github.com/Jibbarth/slacknewsletter">
             <p>Slack Newsletter</p>
-            <img src="https://images.unsplash.com/photo-1705988142466-e468bc654eeb?crop=entropy&amp;cs=srgb&amp;fm=jpg&amp;ixid=M3w2MzI5ODF8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc4Mjg2MjN8&amp;ixlib=rb-4.1.0&amp;q=85&amp;auto=format&amp;w=200&amp;h=150&amp;fit=crop&amp;crop=edges,entropy" />
+            <img src="https://images.unsplash.com/photo-1705988142466-e468bc654eeb?crop=entropy&amp;cs=srgb&amp;fm=jpg&amp;ixid=M3w2MzI5ODF8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc4NjQwOTN8&amp;ixlib=rb-4.1.0&amp;q=85&amp;auto=format&amp;w=200&amp;h=150&amp;fit=crop&amp;crop=edges,entropy" />
           </a>
       </td>
       <td width="33.333333333333%" align="center">
@@ -55,11 +55,11 @@ I'm **Lead developer** at **Synolia** based in **Bordeaux**.
 
 **🌟 Latest Stars**:
 
+* [anak1n-twelf/rune-betterui](https://github.com/anak1n-twelf/rune-betterui)  - _Interactive answers for OpenCode Rune: charts, tables, timelines, forms and choices drawn as native cards under the model&#039;s message._
+* [garak/modern-php](https://github.com/garak/modern-php)  - _Agent skill: version-aware PHP modernisation. Detects the project&#039;s PHP floor and ceiling, suggests or applies modernisations and deprecation fixes for PHP 7.x to 8.6._
 * [YoanWai/stremio-mcp](https://github.com/YoanWai/stremio-mcp)  - _MCP server for Stremio. Search and browse titles, manage the library, install and order addons across every signed-in device, and control playback on desktop, Chromecast or Android TV._
 * [cortexkit/magic-context](https://github.com/cortexkit/magic-context)  - _Unbounded context. Memory that manages itself. One session, for life. The hippocampus for coding agents, part of CortexKit._
 * [erkamyaman/unslop-anything](https://github.com/erkamyaman/unslop-anything)  - _Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes AI-looking UI and UX in mobile apps, web apps, and websites._
-* [shaharia-lab/slackcli](https://github.com/shaharia-lab/slackcli)  - _Slack CLI for humans and AI agents. Read, send, search and reply across one or many Slack workspaces from the terminal. No Slack app needed._
-* [googleworkspace/cli](https://github.com/googleworkspace/cli)  - _Community CLI for Google Workspace APIs._
 
 <details>
 <summary> Want to see my github stats ? </summary>
