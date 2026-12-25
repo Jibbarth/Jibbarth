@@ -1,4 +1,4 @@
-![banner image](https://images.unsplash.com/photo-1576836165612-8bc9b07e7778?crop=entropy&amp;cs=srgb&amp;fm=jpg&amp;ixid=M3w2MzI5ODF8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTgyMDUwMDB8&amp;ixlib=rb-4.1.0&amp;q=85&amp;auto=format&amp;w=854&amp;h=300&amp;fit=crop&amp;crop=edges,entropy)
+![banner image](https://images.unsplash.com/photo-1566837945700-30057527ade0?crop=entropy&amp;cs=srgb&amp;fm=jpg&amp;ixid=M3w2MzI5ODF8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTgyMzgzMDV8&amp;ixlib=rb-4.1.0&amp;q=85&amp;auto=format&amp;w=854&amp;h=300&amp;fit=crop&amp;crop=edges,entropy)
 
 <h2 align="center">Hi, I'm Jibé 👋</h2>
 
@@ -19,7 +19,7 @@ I'm **Lead developer** at **Synolia** based in **Bordeaux**.
       <td width="33.333333333333%" align="center">
           <a href="https://github.com/Jibbarth/slacknewsletter">
             <p>Slack Newsletter</p>
-            <img src="https://images.unsplash.com/photo-1644574141709-c739285ae771?crop=entropy&amp;cs=srgb&amp;fm=jpg&amp;ixid=M3w2MzI5ODF8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTgyMDUwMDN8&amp;ixlib=rb-4.1.0&amp;q=85&amp;auto=format&amp;w=200&amp;h=150&amp;fit=crop&amp;crop=edges,entropy" />
+            <img src="https://images.unsplash.com/photo-1660137340590-d48549625980?crop=entropy&amp;cs=srgb&amp;fm=jpg&amp;ixid=M3w2MzI5ODF8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTgyMzgzMDh8&amp;ixlib=rb-4.1.0&amp;q=85&amp;auto=format&amp;w=200&amp;h=150&amp;fit=crop&amp;crop=edges,entropy" />
           </a>
       </td>
       <td width="33.333333333333%" align="center">
@@ -55,11 +55,11 @@ I'm **Lead developer** at **Synolia** based in **Bordeaux**.
 
 **🌟 Latest Stars**:
 
+* [glm02/arbre-genealogique](https://github.com/glm02/arbre-genealogique) 
 * [mbillow/localthings](https://github.com/mbillow/localthings)  - _Control your Samsung appliances from Home Assistant over your home network, with no cloud account._
 * [bontiv/vtherm_quirks](https://github.com/bontiv/vtherm_quirks)  - _Quirks for Versatile Thermostat_
 * [anak1n-twelf/rune-betterui](https://github.com/anak1n-twelf/rune-betterui)  - _Interactive answers for OpenCode Rune: charts, tables, timelines, forms and choices drawn as native cards under the model&#039;s message._
 * [garak/modern-php](https://github.com/garak/modern-php)  - _Agent skill: version-aware PHP modernisation. Detects the project&#039;s PHP floor and ceiling, suggests or applies modernisations and deprecation fixes for PHP 7.x to 8.6._
-* [YoanWai/stremio-mcp](https://github.com/YoanWai/stremio-mcp)  - _MCP server for Stremio. Search and browse titles, manage the library, install and order addons across every signed-in device, and control playback on desktop, Chromecast or Android TV._
 
 <details>
 <summary> Want to see my github stats ? </summary>
