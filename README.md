@@ -1,4 +1,4 @@
-![banner image](https://images.unsplash.com/photo-1457305237443-44c3d5a30b89?crop=entropy&amp;cs=srgb&amp;fm=jpg&amp;ixid=M3w2MzI5ODF8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg0NzM0NzJ8&amp;ixlib=rb-4.1.0&amp;q=85&amp;auto=format&amp;w=854&amp;h=300&amp;fit=crop&amp;crop=edges,entropy)
+![banner image](https://images.unsplash.com/photo-1592609931095-54a2168ae893?crop=entropy&amp;cs=srgb&amp;fm=jpg&amp;ixid=M3w2MzI5ODF8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg1MDgyNTd8&amp;ixlib=rb-4.1.0&amp;q=85&amp;auto=format&amp;w=854&amp;h=300&amp;fit=crop&amp;crop=edges,entropy)
 
 <h2 align="center">Hi, I'm Jibé 👋</h2>
 
@@ -19,7 +19,7 @@ I'm **Lead developer** at **Synolia** based in **Bordeaux**.
       <td width="33.333333333333%" align="center">
           <a href="https://github.com/Jibbarth/slacknewsletter">
             <p>Slack Newsletter</p>
-            <img src="https://images.unsplash.com/photo-1602265568624-29e8dc535bd6?crop=entropy&amp;cs=srgb&amp;fm=jpg&amp;ixid=M3w2MzI5ODF8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg0NzM0NzZ8&amp;ixlib=rb-4.1.0&amp;q=85&amp;auto=format&amp;w=200&amp;h=150&amp;fit=crop&amp;crop=edges,entropy" />
+            <img src="https://images.unsplash.com/photo-1557200134-3103da7b6bff?crop=entropy&amp;cs=srgb&amp;fm=jpg&amp;ixid=M3w2MzI5ODF8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg1MDgyNjB8&amp;ixlib=rb-4.1.0&amp;q=85&amp;auto=format&amp;w=200&amp;h=150&amp;fit=crop&amp;crop=edges,entropy" />
           </a>
       </td>
       <td width="33.333333333333%" align="center">
@@ -55,11 +55,11 @@ I'm **Lead developer** at **Synolia** based in **Bordeaux**.
 
 **🌟 Latest Stars**:
 
+* [Nodlik/StPageFlip](https://github.com/Nodlik/StPageFlip)  - _Simple library for creating realistic page turning effects_
+* [sam-dumont/immich-memories](https://github.com/sam-dumont/immich-memories)  - _Turn your Immich photos and videos into memory films. Self-hosted, with titles and music._
+* [ArnaudCrl/immich-automated-selfie-timelapse](https://github.com/ArnaudCrl/immich-automated-selfie-timelapse)  - _Automated face extraction, resizing and alignment suitable to make a selfie timelapse video._
+* [holoskii/immich-retrace](https://github.com/holoskii/immich-retrace)  - _Retrace for Immich: your photo library on a map and timeline_
 * [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot)  - _A code-first film studio written in Blood_
-* [symfony/skills](https://github.com/symfony/skills) 
-* [glm02/arbre-genealogique](https://github.com/glm02/arbre-genealogique) 
-* [mbillow/localthings](https://github.com/mbillow/localthings)  - _Control your Samsung appliances from Home Assistant over your home network, with no cloud account._
-* [bontiv/vtherm_quirks](https://github.com/bontiv/vtherm_quirks)  - _Quirks for Versatile Thermostat_
 
 <details>
 <summary> Want to see my github stats ? </summary>
